@@ -72,6 +72,36 @@
             margin-left: 10px;
             flex-grow: 1;
             font-family: monospace;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        .preview-img-container {
+            background-color: #f1f5f9;
+            max-height: 62vh;
+            overflow-y: auto;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+        }
+        .preview-img-container img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        .thumb-btn {
+            border: 2px solid transparent;
+            border-radius: 6px;
+            padding: 4px 10px;
+            font-size: 0.82rem;
+            background: #e2e8f0;
+            color: #334155;
+            transition: all 0.15s ease;
+        }
+        .thumb-btn.active, .thumb-btn:hover {
+            background: var(--accent-blue);
+            color: #ffffff;
+            border-color: #1d4ed8;
         }
         @media print {
             .navbar, .no-print { display: none !important; }
@@ -139,7 +169,7 @@
         <div class="container">
             <div class="text-center mb-4">
                 <h2 class="fw-bold mb-1">Projetos Desenvolvidos & Entregas Técnicas</h2>
-                <p class="text-muted no-print"><i class="bi bi-hand-index-thumb me-1"></i>Clique em qualquer projeto para visualizar a interface Front-end</p>
+                <p class="text-muted no-print"><i class="bi bi-hand-index-thumb me-1"></i>Clique em qualquer projeto para visualizar as telas do sistema</p>
             </div>
             <div class="row g-4">
                 
@@ -162,7 +192,7 @@
                                 <span class="badge badge-tech">Gemini API</span>
                             </div>
                             <button class="btn btn-sm btn-outline-primary w-100 no-print">
-                                <i class="bi bi-window me-1"></i>Ver Prévia Front-end
+                                <i class="bi bi-images me-1"></i>Ver Telas (2)
                             </button>
                         </div>
                     </div>
@@ -187,7 +217,7 @@
                                 <span class="badge badge-tech">Bootstrap 5</span>
                             </div>
                             <button class="btn btn-sm btn-outline-info text-dark w-100 no-print">
-                                <i class="bi bi-window me-1"></i>Ver Prévia Front-end
+                                <i class="bi bi-images me-1"></i>Ver Telas (6)
                             </button>
                         </div>
                     </div>
@@ -203,7 +233,7 @@
                             </div>
                             <h5 class="card-title fw-bold">Oliveira Celulares</h5>
                             <p class="card-text text-muted flex-grow-1">
-                                Aplicação web MVC com vitrine de smartphones em promoção, registro de compra com um clique, barra de navegação responsiva e aba de suporte integrada com WhatsApp e E-mail.
+                                Aplicação web MVC com vitrine e controle de estoque de smartphones, cadastro de clientes, registro de vendas e interface responsiva desenvolvida com Flask e SQLAlchemy.
                             </p>
                             <div class="mt-2 mb-3">
                                 <span class="badge badge-tech">Python</span>
@@ -212,7 +242,7 @@
                                 <span class="badge badge-tech">Bootstrap 5</span>
                             </div>
                             <button class="btn btn-sm btn-outline-success w-100 no-print">
-                                <i class="bi bi-window me-1"></i>Ver Prévia Front-end
+                                <i class="bi bi-images me-1"></i>Ver Telas (2)
                             </button>
                         </div>
                     </div>
@@ -237,7 +267,7 @@
                                 <span class="badge badge-tech">HTML5/CSS3</span>
                             </div>
                             <button class="btn btn-sm btn-outline-dark w-100 no-print">
-                                <i class="bi bi-window me-1"></i>Ver Prévia Front-end
+                                <i class="bi bi-window me-1"></i>Ver Detalhes
                             </button>
                         </div>
                     </div>
@@ -262,4 +292,296 @@
                                 <span class="badge badge-tech">Webhooks</span>
                             </div>
                             <button class="btn btn-sm btn-outline-warning text-dark w-100 no-print">
-                                <i class="bi bi-window me-1"></i>Ver
+                                <i class="bi bi-window me-1"></i>Ver Detalhes
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Projeto 6: Repositório DSM2 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 project-card p-3" onclick="window.open('https://github.com/Jhow1609/DSM2', '_blank')">
+                        <div class="card-body d-flex flex-column">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="badge bg-secondary">Acadêmico — FATEC</span>
+                                <i class="bi bi-git fs-4 text-secondary"></i>
+                            </div>
+                            <h5 class="card-title fw-bold">Portfólio Acadêmico DSM2</h5>
+                            <p class="card-text text-muted flex-grow-1">
+                                Repositório central com atividades práticas de Engenharia de Software II, Banco de Dados Relacional, Estrutura de Dados e Desenvolvimento Web Multiplataforma.
+                            </p>
+                            <div class="mt-2 mb-3">
+                                <span class="badge badge-tech">Git / GitHub</span>
+                                <span class="badge badge-tech">SQL / MySQL</span>
+                                <span class="badge badge-tech">C# (.NET)</span>
+                                <span class="badge badge-tech">Modelagem DER</span>
+                            </div>
+                            <a href="https://github.com/Jhow1609/DSM2" target="_blank" class="btn btn-sm btn-outline-secondary w-100 no-print">
+                                <i class="bi bi-box-arrow-up-right me-1"></i>Acessar no GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Tecnologias -->
+    <section id="stack" class="py-5">
+        <div class="container">
+            <h2 class="fw-bold mb-4 text-center">Stack Tecnológico & Competências</h2>
+            <div class="row g-4 text-center">
+                <div class="col-md-4">
+                    <div class="p-4 bg-white rounded-3 shadow-sm h-100">
+                        <i class="bi bi-code-slash fs-2 text-primary mb-2"></i>
+                        <h5 class="fw-bold">Back-end & APIs</h5>
+                        <p class="text-muted small mb-0">Python 3, FastAPI, Flask, C# (.NET), SQLAlchemy ORM, ReportLab, Integração Gemini API, Webhooks</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="p-4 bg-white rounded-3 shadow-sm h-100">
+                        <i class="bi bi-layout-text-window-reverse fs-2 text-success mb-2"></i>
+                        <h5 class="fw-bold">Front-end & UI</h5>
+                        <p class="text-muted small mb-0">HTML5, CSS3, JavaScript (ES6+), Bootstrap 5, Tailwind CSS, Jinja2 Templates, Design Responsivo</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="p-4 bg-white rounded-3 shadow-sm h-100">
+                        <i class="bi bi-database-check fs-2 text-info mb-2"></i>
+                        <h5 class="fw-bold">Dados & Engenharia</h5>
+                        <p class="text-muted small mb-0">MySQL, SQLite, Modelagem Relacional, Git/GitHub, Normas ABNT/IEC, Controle de Qualidade</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato / Rodapé -->
+    <footer id="contato" class="bg-dark text-white py-4 text-center">
+        <div class="container">
+            <h5 class="fw-bold mb-2">Jonata Luiz de Oliveira</h5>
+            <p class="text-secondary small mb-3">Olímpia, SP • Desenvolvimento de Software Multiplataforma (FATEC)</p>
+            <div class="d-flex justify-content-center gap-3 mb-3 no-print">
+                <a href="https://github.com/Jhow1609" target="_blank" class="btn btn-outline-light btn-sm">
+                    <i class="bi bi-github me-1"></i>GitHub
+                </a>
+                <a href="https://www.linkedin.com" target="_blank" class="btn btn-outline-light btn-sm">
+                    <i class="bi bi-linkedin me-1"></i>LinkedIn
+                </a>
+            </div>
+            <p class="text-secondary small mb-0">&copy; 2026 Jonata Luiz de Oliveira. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Modal de Pré-visualização de Telas -->
+    <div class="modal fade" id="previewModal" tabindex="-1" aria-labelledby="previewModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-xl modal-dialog-centered">
+            <div class="modal-content border-0 shadow-lg">
+                <div class="modal-header bg-dark text-white">
+                    <div>
+                        <h5 class="modal-title fw-bold mb-0" id="previewModalLabel">Prévia do Projeto</h5>
+                        <small class="text-info" id="previewStepCaption"></small>
+                    </div>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Fechar"></button>
+                </div>
+                <div class="modal-body bg-light">
+                    <!-- Barra de seleção rápida de telas -->
+                    <div id="previewTabs" class="d-flex flex-wrap gap-2 mb-3 justify-content-center"></div>
+
+                    <!-- Janela de Navegador Simulada -->
+                    <div class="browser-mockup">
+                        <div class="browser-header">
+                            <span class="browser-dot" style="background:#ef4444;"></span>
+                            <span class="browser-dot" style="background:#f59e0b;"></span>
+                            <span class="browser-dot" style="background:#10b981;"></span>
+                            <div class="browser-url" id="browserUrlText">http://localhost:8000</div>
+                            <div class="btn-group btn-group-sm ms-2" id="navArrows">
+                                <button type="button" class="btn btn-outline-secondary py-0 px-2" onclick="mudarSlide(-1)" title="Tela anterior">
+                                    <i class="bi bi-chevron-left"></i>
+                                </button>
+                                <button type="button" class="btn btn-outline-secondary py-0 px-2" onclick="mudarSlide(1)" title="Próxima tela">
+                                    <i class="bi bi-chevron-right"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="preview-img-container" id="previewImgWrapper">
+                            <img id="previewImage" src="" alt="Tela do sistema">
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer justify-content-between">
+                    <span class="text-muted small" id="previewDescription"></span>
+                    <div class="d-flex gap-2">
+                        <a id="previewRepoBtn" href="https://github.com/Jhow1609/DSM2" target="_blank" class="btn btn-primary btn-sm">
+                            <i class="bi bi-github me-1"></i>Ver Código no GitHub
+                        </a>
+                        <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">Fechar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Mapeamento de todos os projetos e suas respectivas telas
+        const projetosData = {
+            sicc: {
+                titulo: "SICC — Sistema Integrado de Conformidade",
+                repo: "https://github.com/Jhow1609/DSM2",
+                descricao: "Validação automatizada de ensaios laboratoriais contra normas técnicas e emissão de relatórios PDF.",
+                telas: [
+                    {
+                        nome: "1. Painel Principal (Dashboard)",
+                        url: "http://127.0.0.1:8000/",
+                        src: "img/sicc/dashboard.png"
+                    },
+                    {
+                        nome: "2. Documentação API (Swagger)",
+                        url: "http://127.0.0.1:8000/docs",
+                        src: "img/sicc/api-docs.png"
+                    }
+                ]
+            },
+            orcamentos: {
+                titulo: "Gestor de Orçamentos & Clientes",
+                repo: "https://github.com/Jhow1609/DSM2",
+                descricao: "Fluxo completo: autenticação de usuário, cadastro de clientes/produtos, geração de orçamento e histórico.",
+                telas: [
+                    {
+                        nome: "1. Acesso ao Sistema (Login)",
+                        url: "http://127.0.0.1:5000/login",
+                        src: "img/orcamentos/login.png"
+                    },
+                    {
+                        nome: "2. Cadastro de Usuário",
+                        url: "http://127.0.0.1:5000/cadastro",
+                        src: "img/orcamentos/cadastro.png"
+                    },
+                    {
+                        nome: "3. Cadastro de Clientes",
+                        url: "http://127.0.0.1:5000/clientes",
+                        src: "img/orcamentos/clientes.png"
+                    },
+                    {
+                        nome: "4. Catálogo de Produtos",
+                        url: "http://127.0.0.1:5000/produtos",
+                        src: "img/orcamentos/produtos.png"
+                    },
+                    {
+                        nome: "5. Emissão de Orçamento",
+                        url: "http://127.0.0.1:5000/orcamento",
+                        src: "img/orcamentos/orcamento.png"
+                    },
+                    {
+                        nome: "6. Histórico Salvo",
+                        url: "http://127.0.0.1:5000/historico",
+                        src: "img/orcamentos/historico.png"
+                    }
+                ]
+            },
+            celulares: {
+                titulo: "Oliveira Celulares — Sistema de Produtos e Clientes",
+                repo: "https://github.com/Jhow1609/DSM2",
+                descricao: "Arquitetura MVC em Flask com gestão de catálogo de smartphones, estoque e base de clientes.",
+                telas: [
+                    {
+                        nome: "1. Catálogo & Estoque de Produtos",
+                        url: "http://127.0.0.1:5000/produtos",
+                        src: "img/celulares/produtos.png"
+                    },
+                    {
+                        nome: "2. Base de Clientes",
+                        url: "http://127.0.0.1:5000/clientes",
+                        src: "img/celulares/clientes.png"
+                    }
+                ]
+            },
+            flaskr: {
+                titulo: "Flaskr MVC & Calculadoras Trabalhistas",
+                repo: "https://github.com/Jhow1609/DSM2",
+                descricao: "Refatoração para SQLAlchemy ORM com upload de arquivos e cálculos de IRPF e rescisão.",
+                telas: []
+            },
+            leads: {
+                titulo: "CRM & Follow-up Automatizado",
+                repo: "https://github.com/Jhow1609/DSM2",
+                descricao: "Automação de mensagens via WhatsApp Cloud API e E-mail agendadas com APScheduler e Webhooks.",
+                telas: []
+            }
+        };
+
+        let projetoAtual = null;
+        let slideAtual = 0;
+        const previewModal = new bootstrap.Modal(document.getElementById('previewModal'));
+
+        function abrirPreview(chaveProjeto) {
+            projetoAtual = projetosData[chaveProjeto];
+            if (!projetoAtual) return;
+
+            slideAtual = 0;
+            document.getElementById('previewModalLabel').textContent = projetoAtual.titulo;
+            document.getElementById('previewDescription').textContent = projetoAtual.descricao;
+            document.getElementById('previewRepoBtn').href = projetoAtual.repo;
+
+            renderizarSlide();
+            previewModal.show();
+        }
+
+        function mudarSlide(direcao) {
+            if (!projetoAtual || projetoAtual.telas.length === 0) return;
+            const total = projetoAtual.telas.length;
+            slideAtual = (slideAtual + direcao + total) % total;
+            renderizarSlide();
+        }
+
+        function irParaSlide(indice) {
+            slideAtual = indice;
+            renderizarSlide();
+        }
+
+        function renderizarSlide() {
+            const tabsContainer = document.getElementById('previewTabs');
+            const imgWrapper = document.getElementById('previewImgWrapper');
+            const navArrows = document.getElementById('navArrows');
+            const caption = document.getElementById('previewStepCaption');
+            const urlBar = document.getElementById('browserUrlText');
+
+            tabsContainer.innerHTML = '';
+
+            if (!projetoAtual.telas || projetoAtual.telas.length === 0) {
+                caption.textContent = "Projeto Back-end / Arquitetura em Código";
+                urlBar.textContent = projetoAtual.repo;
+                navArrows.style.display = 'none';
+                imgWrapper.innerHTML = `
+                    <div class="p-5 text-center text-muted w-100">
+                        <i class="bi bi-code-square fs-1 text-primary mb-3 d-block"></i>
+                        <h6 class="fw-bold text-dark">Código-fonte disponível no repositório</h6>
+                        <p class="mb-0 small">Clique em "Ver Código no GitHub" abaixo para inspecionar os módulos e rotas deste projeto.</p>
+                    </div>
+                `;
+                return;
+            }
+
+            const tela = projetoAtual.telas[slideAtual];
+            caption.textContent = `${tela.nome} (${slideAtual + 1} de ${projetoAtual.telas.length})`;
+            urlBar.textContent = tela.url;
+            navArrows.style.display = projetoAtual.telas.length > 1 ? 'inline-flex' : 'none';
+
+            // Cria os botões de seleção rápida de tela
+            projetoAtual.telas.forEach((item, index) => {
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.className = `thumb-btn ${index === slideAtual ? 'active' : ''}`;
+                btn.textContent = item.nome;
+                btn.onclick = () => irParaSlide(index);
+                tabsContainer.appendChild(btn);
+            });
+
+            imgWrapper.innerHTML = `<img src="${tela.src}" alt="${tela.nome}">`;
+            imgWrapper.scrollTop = 0;
+        }
+    </script>
+</body>
+</html>
